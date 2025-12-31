@@ -1,3 +1,3 @@
-While reviewing the Production schema, I noticed the existing column contains numeric values. However, as per the JIRA story, my understanding is that all newly added _NEW columns should be created as VARCHAR(16777216).
+Do we need to determine the column data type and maximum character length based on the data currently present in the database, or will the Product Owner provide the expected data type and size as part of the requirement?
 
-Could you please confirm whether we should follow the JIRA specification strictly (use VARCHAR(16777216)) or align the _NEW column data types with the current Production schema?
+Please advise so we can proceed accordingly.
