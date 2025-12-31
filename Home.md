@@ -1,3 +1,5 @@
-Do we need to determine the column data type and maximum character length based on the data currently present in the database, or will the Product Owner provide the expected data type and size as part of the requirement?
-
-Please advise so we can proceed accordingly.
+SELECT
+  MAX(LENGTH(REGEXP_REPLACE(ABS(MIN_IRR)::STRING, '\\..*', ''))) AS max_integer_digits,
+  MAX(LENGTH(REGEXP_REPLACE(ABS(MIN_IRR)::STRING, '.*\\.', ''))) AS max_decimal_digits
+FROM DEV_STAGING.PUBLIC.DEALCLOUD_DAILY_DEALS
+WHERE MIN_IRR IS NOT NULL;
