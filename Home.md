@@ -1,19 +1,14 @@
-Rename existing column
+Hi [Manager’s Name],
 
-Rename MIN_MOIC to MIN_MOIC_BKP to preserve current data during the change.
+I hope you are doing well.
 
-Create new column with target data type
+I would like to request approval for working from home from **12th January to 28th February**, as my wife’s delivery is expected during this period. I will need to be at home to support her and take care of family responsibilities.
 
-Add a new MIN_MOIC column with data type NUMBER(38,10) as per the requirement.
+Please be assured that this will not impact my work. I will remain fully available during office hours, attend all meetings, and ensure that deliverables are completed on time without any disruption.
 
-Backfill data safely
+Kindly let me know if you need any additional details or if we can discuss this further.
 
-Populate the new column by converting values from MIN_MOIC_BKP using a safe numeric cast to avoid runtime errors.
+Thank you for your understanding and support.
 
-Remove backup column
-
-Drop MIN_MOIC_BKP after successful data migration to keep the schema clean.
-
-Apply business definition
-
-Add a descriptive comment to the new MIN_MOIC column for reporting and data governance clarity.
+Best regards,
+**Vaithisvaran S**
