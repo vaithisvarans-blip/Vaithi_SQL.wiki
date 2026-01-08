@@ -1,3 +1,1 @@
-
-AGENT | The entity appointed to act on behalf of lenders or investors to administer, manage, and enforce the terms of a financing or investment agreement.
-LEVERED | Indicates that the investment or vehicle employs borrowed capital to increase exposure, with returns and risk measured on a levered basis.
+Agent column contains NULL values in prod DB, can I take this column Datatype would be varchar based on column definition what we have it in JIRA story? or can we have any sample data?
