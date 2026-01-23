@@ -1,14 +1,3 @@
-Subject: Paternity Leave – Expected in February
+Yesterday/today I’ve been working on testing the new OAuth-based Snowflake templates that are assigned to the data ninjas as part of the AB OAuth migration.
 
-Hi <Manager Name>,
-
-I wanted to inform you that I am expecting to take paternity leave around early February, as my wife’s delivery is expected during that period.
-
-Based on the situation, I may need to take paternity leave for either "the 1st week of February or the 2nd week of February". I will keep you informed and confirm the exact dates as soon as possible.
-
-Please let me know if this works from a planning perspective.
-
-Thank you for your understanding and support.
-
-Best regards,
-Vaithisvaran S
+My goal here is to validate that Snowflake connections are now going through OAuth instead of using manual IDs and passwords. I’m following the testing strategy defined in the migration documentation to make sure the new template version is both correct and safe before it’s fully adopted.
