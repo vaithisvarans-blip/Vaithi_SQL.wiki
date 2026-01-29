@@ -1,3 +1,1 @@
-Yesterday/today I’ve been working on testing the new OAuth-based Snowflake templates that are assigned to the data ninjas as part of the AB OAuth migration.
-
-My goal here is to validate that Snowflake connections are now going through OAuth instead of using manual IDs and passwords. I’m following the testing strategy defined in the migration documentation to make sure the new template version is both correct and safe before it’s fully adopted.
+Hi Team, sorry for late notice, I wanted to inform you that I,ll be on paternity leave from today as my wife is expected delivery. I will send a detailed mail once I return from the hospital. Thanks for your support.
