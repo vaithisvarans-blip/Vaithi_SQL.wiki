@@ -1,12 +1,5 @@
-Dear Team / Dear [Manager’s Name],
+As a data engineer I want to dig into the following CTEs (pulled from [VW_STAGE_DIM_ASSET](https://app.snowflake.com/mjbmfds/libertymutual_lmi_ent/#/data/databases/PROD_PORTFOLIO_INTEL/schemas/PUBLIC/view/VW_STAGE_DIM_ASSET)/[VW_STAGE_DIM_ASSET_MONTHLY](https://app.snowflake.com/mjbmfds/libertymutual_lmi_ent/#/data/databases/PROD_PORTFOLIO_INTEL/schemas/PUBLIC/view/VW_STAGE_DIM_ASSET_MONTHLY)) and determine the impact (record count changes, duplicates, any other changes to data, etc.) of removing the following filters:
 
-I am happy to inform you that I have been blessed with a baby boy on **29 January 2026**.
 
-I would like to avail **paternity leave from 29 January 2026 to 04 February 2026** to take care of my family. I will resume work on **05 February 2026**.
 
-During my absence, **Telma Caroline / Hadi will take care of my responsibilities**.
-
-Thank you for your understanding and support.
-
-Best regards,
-Vaithisvaran S
+AND (WSOE.LEAD_MANAGER <>'' OR WSOE.DEAL_SPONSOR <>'')    AND (WSOE.LEAD_MANAGER IS NOT NULL OR WSOE.DEAL_SPONSOR IS NOT NULL)
