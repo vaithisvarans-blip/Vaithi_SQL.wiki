@@ -1,17 +1,1 @@
-✅ How You Can Compare
-👉 Count Difference
-SELECT FILTER_FLAG, COUNT(*)
-FROM FINAL_TABLE
-GROUP BY FILTER_FLAG;
-
-👉 Find Newly Added Records
-SELECT *
-FROM FINAL_TABLE
-GROUP BY BUSINESS_DATE, ALADDIN_ID
-HAVING COUNT(DISTINCT FILTER_FLAG) = 1;
-
-👉 Find Attribute Differences
-SELECT *
-FROM FINAL_TABLE
-QUALIFY COUNT(*) OVER 
-(PARTITION BY BUSINESS_DATE, ALADDIN_ID) > 1;
+do the comparison before and after aladdin_id , coupen_rate expected output only with 18 aladin id
