@@ -11,7 +11,7 @@ to walk you through our iCEDQ Private Market Day-over-Day Changes rule and show 
 
 "So first, the problem."
 
-"We hold Private Market positions in CDST IBOR Holdings, sourced from WSO. Sometimes backdated transactions come in and cause big unexpected swings in position values. If we don't catch those early, they flow into downstream reports, create confusion, and people start asking questions we don't have answers to. So we built this rule to catch that automatically — any position where Market Value, Current Face, or Commitment jumps by more than 20 million dollars in a single day gets flagged."
+"We hold Private Market positions in CDST IBOR Holdings, sourced from WSO. Sometimes backdated transactions come in and cause big unexpected swings in position values.  So we built this rule to catch that automatically — any position where Market Value, Current Face, or Commitment jumps by more than 20 million dollars in a single day gets flagged."
 
 "Let me show you exactly what that looks like with a real example."
 
